@@ -27,9 +27,7 @@ function Catalogo() {
 
   const fuse = new Fuse(productos, {
     keys: [
-      "descripcion",
-      "marca",
-      "rubro"
+      "descripcion"
     ],
     threshold: 0.35,
     ignoreLocation: true
