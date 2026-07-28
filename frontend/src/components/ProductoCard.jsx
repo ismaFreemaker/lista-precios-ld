@@ -1,5 +1,7 @@
 function ProductoCard({ producto }) {
-
+  const precioActual = Number(producto.precio_venta);
+  const precioOriginal = Math.round(precioActual / 0.8);
+    
   return (
 
     <div
@@ -38,15 +40,48 @@ function ProductoCard({ producto }) {
 
       <div
         style={{
-          marginLeft: "15px",
-          fontWeight: "700",
-          color: "#088f27",
-          fontSize: "22px"
+          textAlign: "right",
+          minWidth: "120px"
         }}
       >
-        ${Number(producto.precio_venta).toLocaleString("es-AR")}
-      </div>
 
+        <div
+          style={{
+            color: "#d32f2f",
+            textDecoration: "line-through",
+            fontSize: "15px"
+          }}
+        >
+          ${precioOriginal.toLocaleString("es-AR")}
+        </div>
+
+        <div
+          style={{
+            display: "inline-block",
+            background: "#16a34a",
+            color: "white",
+            padding: "2px 8px",
+            borderRadius: "6px",
+            fontSize: "12px",
+            fontWeight: "bold",
+            marginTop: "4px",
+            marginBottom: "6px"
+          }}
+        >
+          20% OFF
+        </div>
+
+        <div
+          style={{
+            fontSize: "28px",
+            fontWeight: "700",
+            color: "#4c10e3"
+          }}
+        >
+          ${precioActual.toLocaleString("es-AR")}
+        </div>
+
+      </div>
     </div>
 
   );
