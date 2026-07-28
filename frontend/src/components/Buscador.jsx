@@ -7,13 +7,13 @@ function Buscador({ busqueda, setBusqueda }) {
       onChange={(e) => setBusqueda(e.target.value)}
       style={{
         width: "100%",
-        padding: "14px",
-        fontSize: "16px",
-        borderRadius: "10px",
-        border: "1px solid #ccc",
-        outline: "none",
-        marginBottom: "20px",
         boxSizing: "border-box",
+        padding: "16px",
+        borderRadius: "15px",
+        border: "none",
+        outline: "none",
+        fontSize: "16px",
+        boxShadow: "0 4px 12px rgba(0,0,0,.15)"
       }}
     />
   );

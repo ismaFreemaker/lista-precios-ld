@@ -40,28 +40,64 @@ function Catalogo() {
     : productos;
 
   return (
+      <div
+        style={{
+          background: "#4c10e3",
+          minHeight: "100vh"
+        }}
+      >
+          <div
+            style={{
+              padding: "35px 20px 25px"
+            }}
+          >
+            <h1
+              style={{
+                color: "white",
+                margin: 0,
+                fontSize: "34px",
+                fontWeight: "700"
+              }}
+            >
+              Lista de precios
+            </h1>
 
-    <div style={{ padding: 20, maxWidth: 700, margin: "0 auto" }}>
+            <p
+              style={{
+                color: "#d9cfff",
+                marginTop: 8,
+                marginBottom: 25
+              }}
+            >
+              Más de {productos.length} productos
+            </p>
 
-      <h1>Lista de precios</h1>
+            <Buscador
+              busqueda={busqueda}
+              setBusqueda={setBusqueda}
+            />
+          </div>
 
-      <Buscador
-        busqueda={busqueda}
-        setBusqueda={setBusqueda}
-      />
+          <div
+            style={{
+              background: "white",
+              borderTopLeftRadius: "30px",
+              borderTopRightRadius: "30px",
+              padding: "20px",
+              minHeight: "80vh"
+            }}
+          >
+            {productosFiltrados.map((producto) => (
 
-      {productosFiltrados.map((producto) => (
+              <ProductoCard
+                key={producto.id}
+                producto={producto}
+              />
 
-        <ProductoCard
-          key={producto.id}
-          producto={producto}
-        />
-
-      ))}
-
-    </div>
-
-  );
+            ))}
+          </div>
+      </div>
+    );
 
 }
 

@@ -1,50 +1,56 @@
 function ProductoCard({ producto }) {
-  return (
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          padding: "16px",
-          borderBottom: "1px solid #e5e5e5",
-          background: "#fff"
-        }}
-      >
-        <div style={{ flex: 1 }}>
-          <div
-            style={{
-              fontSize: "17px",
-              fontWeight: "600",
-              color: "#222"
-            }}
-          >
-            {producto.descripcion}
-          </div>
 
-          <div
-            style={{
-              marginTop: "4px",
-              fontSize: "14px",
-              color: "#777"
-            }}
-          >
-            {producto.marca}
-          </div>
+  return (
+
+    <div
+      style={{
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
+        padding: "18px 5px",
+        borderBottom: "1px solid #ececec"
+      }}
+    >
+
+      <div style={{ flex: 1 }}>
+
+        <div
+          style={{
+            fontSize: "16px",
+            fontWeight: "600",
+            color: "#222"
+          }}
+        >
+          {producto.descripcion}
         </div>
 
         <div
           style={{
-            marginLeft: "20px",
-            fontSize: "26px",
-            fontWeight: "bold",
-            color: "#0b8f3b",
-            whiteSpace: "nowrap"
+            fontSize: "13px",
+            color: "#888",
+            marginTop: "4px"
           }}
         >
-          ${producto.precio_venta}
+          {producto.marca}
         </div>
+
       </div>
-    );
+
+      <div
+        style={{
+          marginLeft: "15px",
+          fontWeight: "700",
+          color: "#088f27",
+          fontSize: "22px"
+        }}
+      >
+        ${Number(producto.precio_venta).toLocaleString("es-AR")}
+      </div>
+
+    </div>
+
+  );
+
 }
 
 export default ProductoCard;
