@@ -42,8 +42,9 @@ function Catalogo() {
   return (
       <div
         style={{
-          background: "#4c10e3",
-          minHeight: "100vh"
+          background: "#4314baf3",
+          minHeight: "100vh",
+          position: "relative"
         }}
       >
           <div
@@ -59,7 +60,21 @@ function Catalogo() {
                 fontWeight: "700"
               }}
             >
+              
               Lista de precios
+              <div
+                  style={{
+                    position: "absolute",
+                    top: "25px",
+                    right: "20px",
+                    color: "white",
+                    fontSize: "14px",
+                    fontWeight: "600",
+                    letterSpacing: "1px"
+                  }}
+                >
+                  LA DIAGONAL
+                </div>
             </h1>
 
             <p
@@ -84,7 +99,8 @@ function Catalogo() {
               borderTopLeftRadius: "30px",
               borderTopRightRadius: "30px",
               padding: "20px",
-              minHeight: "80vh"
+              minHeight: "80vh",
+              boxShadow: "0 -8px 30px rgba(0,0,0,.12)"
             }}
           >
             {productosFiltrados.map((producto) => (
