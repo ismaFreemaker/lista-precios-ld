@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@supabase/supabase-js": "^2.110.8",
+    "uuid": "^14.0.1",
+    "xlsx": "^0.18.5"
+  }
+}
